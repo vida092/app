@@ -1,0 +1,5 @@
+app/config/Analyt-IA_API_Especificacion.docx
+__pycache__/
+*.pyc
+
+app/.vscode/
